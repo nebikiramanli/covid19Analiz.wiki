@@ -23,4 +23,6 @@ let tableColumnAsName = value.tableColumnAsName;
 
 Bu rapor `GetProductReport`  metodundan alınmatadır. Metot iki  değer almaktadır `fromDate` ve `toDate`.
 
-# Duruş Raporu 
+# Duruş Raporu
+[Use Case.pdf](https://github.com/nebikiramanli/covid19Analiz/files/8573044/Use.Case.pdf)
+ 
